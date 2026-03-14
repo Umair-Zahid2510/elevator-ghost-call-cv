@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# YOLO model weights (large binary files -- re-downloaded automatically)
+*.pt
+*.onnx
+
+# Output artifacts (generated at runtime)
+output/
+!output/.gitkeep
+
+# Data images (add your own or use generate_samples.py)
+data/floors/*.jpg
+data/floors/*.jpeg
+data/floors/*.png
+data/floors/*.bmp
+data/floors/*.webp
+!data/floors/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kiro / Antigravity
+.kiro/
