@@ -8,7 +8,7 @@ A computer vision pipeline + elevator state machine that processes static floor 
 
 ```powershell
 # 1. Create and activate virtual environment
-cd elevator_phantom_calls
+cd elevator-ghost-call-cv
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 
@@ -38,7 +38,7 @@ Output files appear in `output/`:
 ## Project Structure
 
 ```
-elevator_phantom_calls/
+elevator-ghost-call-cv/
 ├── data/floors/             # Input floor images
 ├── src/
 │   ├── dataset_loader.py    # Image ingestion & floor mapping

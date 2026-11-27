@@ -45,3 +45,6 @@ Thumbs.db
 
 # Kiro / Antigravity
 .kiro/
+
+# External training datasets
+datasets/
